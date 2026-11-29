@@ -30,10 +30,9 @@ include(":features:home")
 
 pluginManagement {
     repositories {
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
-        gradlePluginPortal()
         mavenCentral()
         google()
+        gradlePluginPortal()
         includeBuild("plugins")
     }
 }
